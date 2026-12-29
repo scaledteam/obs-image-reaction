@@ -4,7 +4,7 @@ Image that reacts to sound source.
 ## Installing binaries
 Download binaries from [official releases](https://github.com/scaledteam/obs-image-reaction/releases/).
 
-For Windows, move "image-reaction" folder from archive into "C:\ProgramData\obs-studio\plugins\" folder. Create "plugins" folder if necessary.
+For Windows, move "image-reaction" folder from archive into "C:\ProgramData\obs-studio\plugins\" folder. Create "plugins" folder if necessary. Don't forget to remove old plugin from Program Files or Steam folder, since now [official path is ProgramData](https://obsproject.com/kb/legacy-plugin-developer-info), which is hidden folder. 
 
 For GNU/Linux, put "libimage-reaction" folder into "~/.config/obs-studio/plugins/" folder.
 
